@@ -5,13 +5,18 @@
 
 # Olá, sou o Felipe 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Quality+Engineering;Web+%7C+Mobile+%7C+API+Testing;AI-Driven+Testing+%7C+LLM+Evaluation;Quality+Beyond+Testing" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Quality+Engineering;Web+%7C+Mobile+%7C+API+Testing;AI-Driven+Testing+%7C+LLM+Evaluation;Quality+Beyond+Testing" alt="Typing SVG" />
+</p>
 
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="320" />
+<p align="center">
+  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="320" alt="Animação de programação" />
+</p>
 
 </div>
 
 ---
+
 
 ### Sobre mim
 
