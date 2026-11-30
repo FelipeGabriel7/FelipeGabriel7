@@ -4,6 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:7B2FF7&height=100&section=header" width="100%" />
 
 # Olá, sou o Felipe 👋
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Quality+Engineering;Web+%7C+Mobile+%7C+API+Testing;AI-Driven+Testing+%7C+LLM+Evaluation;Quality+Beyond+Testing" />
 
 <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="320" />
