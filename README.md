@@ -34,9 +34,7 @@ Atuo com estratégias de testes, CI/CD, segurança, performance e Inteligência 
 ![Python](https://img.shields.io/badge/Python-20232A?style=flat-square&logo=python)
 ![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=flat-square&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=flat-square&logo=typescript)
-![PHP](https://img.shields.io/badge/PHP-20232A?style=flat-square&logo=php)
 ![Playwright](https://img.shields.io/badge/Playwright-20232A?style=flat-square&logo=playwright)
-![Selenium](https://img.shields.io/badge/Selenium-20232A?style=flat-square&logo=selenium)
 ![Cypress](https://img.shields.io/badge/Cypress-20232A?style=flat-square&logo=cypress)
 ![Postman](https://img.shields.io/badge/Postman-20232A?style=flat-square&logo=postman)
 ![Bruno](https://img.shields.io/badge/Bruno-20232A?style=flat-square&logo=bruno)
@@ -46,7 +44,6 @@ Atuo com estratégias de testes, CI/CD, segurança, performance e Inteligência 
 ![Docker](https://img.shields.io/badge/Docker-20232A?style=flat-square&logo=docker)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-20232A?style=flat-square&logo=githubactions)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-20232A?style=flat-square&logo=azuredevops)
-![Azure Pipelines](https://img.shields.io/badge/Azure_Pipelines-20232A?style=flat-square&logo=azurepipelines)
 
 </div>
 
