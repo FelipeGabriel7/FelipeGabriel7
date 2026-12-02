@@ -1,19 +1,4 @@
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:7B2FF7&height=100&section=header" width="100%" />
-
 # Olá, sou o Felipe 👋
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Quality+Engineering;Web+%7C+Mobile+%7C+API+Testing;AI-Driven+Testing+%7C+LLM+Evaluation;Quality+Beyond+Testing" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="320" alt="Animação de programação" />
-</p>
-
-</div>
 
 Sou **QA Engineer**, focado em engenharia de software e por promover a qualidade em todas as etapas do desenvolvimento. Atuo com testes Web, Mobile e APIs, automação de testes e Inteligência Artificial aplicada à qualidade de software.
 
@@ -22,8 +7,6 @@ Sou **QA Engineer**, focado em engenharia de software e por promover a qualidade
 - 🧠 Pós-graduando em Inteligência Artificial Generativa
 - ⚙️ Foco em automação de testes, confiabilidade e melhoria contínua
 - 🏭 Experiência anterior na indústria automotiva, com processos e padrões de qualidade
-
----
 
 ## 🧪 O que faço
 
@@ -34,8 +17,6 @@ Sou **QA Engineer**, focado em engenharia de software e por promover a qualidade
 - Integração de testes em pipelines CI/CD com GitHub Actions e Azure Pipelines
 - Análise de riscos, segurança, acessibilidade e usabilidade
 - Inteligência Artificial aplicada a testes, LLM Evaluation, RAG e MCP
-
----
 
 ### Tecnologias
 
@@ -76,15 +57,7 @@ Sou **QA Engineer**, focado em engenharia de software e por promover a qualidade
 
 </div>
 
----
-
 ## 📫 Contato
 
 - **LinkedIn:** [linkedin.com/in/felipegabrielqa](https://www.linkedin.com/in/felipegabrielqa/)
 - **E-mail:** [felipegabfd@gmail.com](mailto:felipegabfd@gmail.com)
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:7B2FF7&height=100&section=footer" width="100%" />
-
-</div>
