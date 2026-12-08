@@ -4,7 +4,7 @@ Sou **Engenheiro de Software** com experiência em **Desenvolvimento Full Stack*
 
 - 💻 Desenvolvimento com **TypeScript, JavaScript e Python** (React, Next.js, React Native e Node.js)
 - 🧪 Qualidade integrada ao ciclo de engenharia com **Playwright, Postman e Bruno**
-- 🧠 Inteligência Artificial aplicada ao desenvolvimento — **Agentes de IA, RAG, MCP e LLM Evaluation**
+- 🧠 Inteligência Artificial aplicada ao desenvolvimento **Agentes de IA, RAG, MCP e LLM Evaluation**
 - 🎓 Bacharel em Sistemas de Informação · Pós-graduando em **Engenharia de Software** e **Inteligência Artificial Generativa**
 
 ---
