@@ -20,21 +20,28 @@ Aplico Inteligência Artificial ao SDLC, com foco em Agentic AI, RAG, MCP e LLM 
 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/TypeScript-000000?style=flat&logo=typescript&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/SQL-000000?style=flat" />
+  <img height="24" src="https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Node.js-000000?style=flat&logo=nodedotjs&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/PostgreSQL-000000?style=flat&logo=postgresql&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Firebase-000000?style=flat&logo=firebase&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Playwright-000000?style=flat" />
+  <img height="24" src="https://img.shields.io/badge/Postman-000000?style=flat&logo=postman&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/k6-000000?style=flat&logo=k6&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Google_Cloud-000000?style=flat&logo=googlecloud&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/GitHub_Actions-000000?style=flat&logo=githubactions&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Agentic_AI-000000?style=flat" />
+  <img height="24" src="https://img.shields.io/badge/RAG-000000?style=flat" />
+  <img height="24" src="https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/LLM_Evaluation-000000?style=flat" />
 </p>
-
-
 
 ---
 
