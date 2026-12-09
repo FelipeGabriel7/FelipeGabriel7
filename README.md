@@ -38,7 +38,7 @@ Aplico Inteligência Artificial ao SDLC, com foco em Agentic AI, RAG, MCP e LLM 
 
 ---
 
-🎓 Bacharel em Sistemas de Informação e pós-graduando em Engenharia de Software e Inteligência Artificial Generativa.
+🎓 Bacharel em Sistemas de Informação e pós-graduando em Arquitetura de Software e Inteligência Artificial Generativa.
 
 ## 📫 Contato
 
