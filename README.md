@@ -20,18 +20,17 @@ Aplico Inteligência Artificial ao SDLC, com foco em Agentic AI, RAG, MCP e LLM 
 
 
 <p align="center">
+  <img height="24" src="https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/TypeScript-000000?style=flat&logo=typescript&logoColor=white" />
-  <img height="24" src="https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/SQL-000000?style=flat" />
   <img height="24" src="https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat&logo=tailwindcss&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/Node.js-000000?style=flat&logo=nodedotjs&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/PostgreSQL-000000?style=flat&logo=postgresql&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/Firebase-000000?style=flat&logo=firebase&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/Playwright-000000?style=flat" />
   <img height="24" src="https://img.shields.io/badge/Postman-000000?style=flat&logo=postman&logoColor=white" />
-  <img height="24" src="https://img.shields.io/badge/Google_Cloud-000000?style=flat&logo=googlecloud&logoColor=white" />
-  <img height="24" src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/Docker-000000?style=flat&logo=docker&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/GitHub_Actions-000000?style=flat&logo=githubactions&logoColor=white" />
@@ -40,8 +39,6 @@ Aplico Inteligência Artificial ao SDLC, com foco em Agentic AI, RAG, MCP e LLM 
   <img height="24" src="https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/LLM_Evaluation-000000?style=flat" />
 </p>
-
----
 
 🎓 Bacharel em Sistemas de Informação e pós-graduando em Arquitetura de Software e Inteligência Artificial Generativa.
 
