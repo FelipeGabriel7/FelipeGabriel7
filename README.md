@@ -49,5 +49,9 @@ Aplico Inteligência Artificial ao SDLC, com foco em Agentic AI, RAG, MCP e LLM 
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipegabrielqa/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:felipegabfd@gmail.com)
+<a href="https://www.linkedin.com/in/felipegabrielqa/">
+  <img height="24" src="https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:felipegabfd@gmail.com">
+  <img height="24" src="https://img.shields.io/badge/E--mail-000000?style=flat&logo=gmail&logoColor=white" />
+</a>
