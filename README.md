@@ -1,54 +1,40 @@
+
 # Olá, sou o Felipe 👋
 
-Sou **Engenheiro de Software** com experiência em **Desenvolvimento Full Stack**, **Engenharia de Qualidade (QA)** e **sistemas críticos**. Trabalho na construção de aplicações web, mobile e APIs com foco em código limpo, arquitetura sólida e entregas alinhadas ao negócio.
+**Software Engineer | Full Stack | Quality Engineering | Agentic AI**
 
-- 💻 Desenvolvimento com **TypeScript, JavaScript e Python** (React, Next.js, React Native e Node.js)
-- 🧪 Qualidade integrada ao ciclo de engenharia com **Playwright, Postman e Bruno**
-- 🧠 Inteligência Artificial aplicada ao desenvolvimento **Agentes de IA, RAG, MCP e LLM Evaluation**
-- 🎓 Bacharel em Sistemas de Informação · Pós-graduando em **Engenharia de Software** e **Inteligência Artificial Generativa**
+<img align="right" width="180" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" alt="Coding" />
 
----
+Sou Engenheiro de Software com experiência em desenvolvimento Full Stack e sistemas críticos, atuando na construção de aplicações web e APIs com foco em arquitetura, escalabilidade e qualidade de código.
 
-## 🛠️ Stack & Ferramentas
+Minha experiência em Engenharia de Qualidade é um diferencial na construção de software, integrando automação de testes, validação de APIs e testes de performance ao desenvolvimento.
 
-**Linguagens**
+Aplico Inteligência Artificial ao SDLC, com foco em Agentic AI, RAG, MCP e LLM Evaluation. Atualmente, aprofundando meus conhecimentos em AI-Assisted Development, Arquitetura de Software e Harness Engineering.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<br clear="both" />
 
-**Full Stack & Mobile**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-**Qualidade & Testes**
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Bruno](https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<span>🎓 Bacharel em Sistemas de Informação e pós-graduando em Engenharia de Software e Inteligência Artificial Generativa. </span>
 
-**Bancos de Dados & DevOps**
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-
-**Inteligência Artificial**
-
-![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-6366F1?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-0D9488?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-20232A?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-412991?style=for-the-badge)
-
----
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipegabrielqa/)
-[![Gmail](https://img.shields.io/badge/felipegabfd@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipegabfd@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipegabrielqa/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:felipegabfd@gmail.com)
+
