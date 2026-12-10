@@ -22,6 +22,7 @@ Aplico Inteligência Artificial ao SDLC, com foco em Agentic AI, RAG, MCP e LLM 
 <p align="center">
   <img height="24" src="https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/TypeScript-000000?style=flat&logo=typescript&logoColor=white" />
+  <img height="24" src="https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/SQL-000000?style=flat" />
   <img height="24" src="https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=white" />
   <img height="24" src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
